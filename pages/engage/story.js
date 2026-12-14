@@ -10,7 +10,7 @@ export default function Story() {
 
   function submit(event) {
     event.preventDefault();
-    setMessage('Thank you. Your story is queued for curation by the Africa Unveiled editorial team.');
+    setMessage('Online story submission is not connected yet, so nothing was sent. Please email your story to access@africaunveiled.org.');
     setForm(emptyForm);
   }
 
