@@ -17,7 +17,7 @@ export default function Events({ initialEvents }) {
 
   function submit(event) {
     event.preventDefault();
-    setMessage('Thank you. Event submissions are reviewed by the Africa Unveiled programming team.');
+    setMessage('Online event submission is not connected yet, so nothing was sent. Please email event details to access@africaunveiled.org.');
     setForm(emptyForm);
   }
 
